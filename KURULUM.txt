@@ -1,0 +1,57 @@
+༺━━━━━━━━━ ♔ MAİNA ETKİNLİK BOTU ♔ ━━━━━━━━━༻
+                    ~ Kcalb ~
+
+━━━━━━━━━ ✦ AÇ ✦ ━━━━━━━━━
+1) Python 3.10 veya üstü kurulu olsun.
+2) Müzik için FFmpeg ve Deno (ya da Node 22+) kur.
+     Windows:  winget install Gyan.FFmpeg
+               winget install DenoLand.Deno
+     Telefon (Termux):
+               pkg install python ffmpeg nodejs rust clang libffi libsodium
+               SODIUM_INSTALL=system pip install -r requirements.txt
+               (ilk kurulum uzun sürebilir)
+     Hosting:  paketinde FFmpeg ve Node/Deno yoksa sadece müzik çalışmaz.
+3) Bot klasöründe:  pip install -U -r requirements.txt
+4) discord.com/developers/applications
+     "Server Members Intent" ve "Message Content Intent" açık olsun.
+     Botun izinleri: kanal görme, mesaj, geçmiş, embed, dosya, tepki,
+     rol etiketleme, rolleri yönet, Bağlan, Konuş.
+5) ayarlar.py içinde "TOKENI_BURAYA_YAPISTIR" yerine tokenini yaz.
+6) python bot.py
+7) Sunucu ayarlarında botun rolünü level ödül rollerinin ÜSTÜNE çek.
+
+━━━━━━━━━ ✦ BOTUN AYARI (bir kere) ✦ ━━━━━━━━━
+m.kurulum üst @Lider @Sorumlu @Denetmen @Yardımcı
+m.kurulum ekip yönetim @Üye @Lider @LiderYardımcısı
+m.kurulum ekip reklam  @Üye @Lider @LiderYardımcısı
+m.kurulum ekip tasarım @Üye @Lider @LiderYardımcısı
+m.kurulum ekip sanat   @Üye @Lider @LiderYardımcısı
+m.kurulum davet #kanal        m.kurulum rapor #kanal
+m.kurulum onay #kanal         m.kurulum log #kanal
+m.kurulum hatırlatma #kanal
+m.levelkurulum kanal #kanal   m.levelkurulum rol 5 @rol
+
+m.kurulum üst / ekip ayarını daha önce yaptıysan (maina.db duruyorsa) tekrar gerekmez.
+
+━━━━━━━━━ ✦ KULLAN ✦ ━━━━━━━━━
+Puan isteme : m.talep metin VK reklamını yazdım
+İş verme    : m.görev @kişi gorsel Cumartesi afişi
+Etkinlik    : m.etkinlik ekle 26.12 21:00 VK Gecesi
+              m.görevli 1 @yönetici @yardımcı
+              m.rapor 1 @kişi ID ID | güzel geçti
+Davet       : SS'leri davet kanalına at
+Müzik       : ses odasına gir, m.oynat <şarkı adı veya link>
+Hafta sonu  : m.haftabitir
+
+━━━━━━━━━ ✦ KOMUTLAR ✦ ━━━━━━━━━
+Discord'da m.yardım yaz, menüden bölüm seç. Hepsi açıklamalı.
+Müzik: m.oynat  m.geç  m.duraklat  m.devam  m.sıra  m.durdur
+
+━━━━━━━━━ ✦ AYARLAR (ayarlar.py) ✦ ━━━━━━━━━
+TOKEN                   bot tokeni (kimseyle paylaşma)
+BARAJ                   haftalık puan sınırı (80)
+MUZIK_BEKLEME           boşta kaç saniye sonra sesten çıksın (300)
+KABA_MOD / KUFUR_MOD    False: laf sokma / küfür kapanır
+LIDERLER_BARAJDAN_MUAF  alt ekip liderlerine baraj uygulanmasın mı
+Değiştirince botu yeniden başlat. maina.db puanların kendisi, silme.
+Müzik çalmazsa önce: pip install -U "yt-dlp[default]"
