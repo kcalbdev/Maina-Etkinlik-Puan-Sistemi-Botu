@@ -3,7 +3,7 @@ import os
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 
-TOKEN = "MTU4NjI4NzU2Nzg0NDkzNzg1Mg.GysXG0.Ye7JumA8hzpi-Ram7Yp1zQHZiejfwodbo9b9E4"
+TOKEN = "Token_Buraya_Hocam"
 
 PREFIX = "m."
 BARAJ = 80
